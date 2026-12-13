@@ -26,10 +26,8 @@ waveform is simply the carrier signal. Coefficient of modulation is a term used 
 describe the amount of amplitude change present in an AM waveform. There are three 
 degrees of modulation available based on value of modulation index. 
 1) Under modulation : m<1, Em < Ec 
-2) 
-Critical modulation: m-1, Em = Ec 
-3) Over modulation: 
-m>1, Em > Ec 
+2) Critical modulation: m-1, Em = Ec 
+3) Over modulation: m>1, Em > Ec 
 Note: Keep all the switch faults in off position 
 # Algorithm  
 1. Define Parameters 
@@ -69,6 +67,4 @@ PROCEDURE
 # RESULT
 
 
- Execute the code 
- If any Error, correct it in code and execute again 
- Verify the generated waveform using Tabulation and Model Waveform
+
